@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>입주청소의 모든 것</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#eeeeee",
+              "primary-fixed-dim": "#bfc2ff",
+              "on-tertiary-container": "#798c96",
+              "tertiary-fixed-dim": "#b6c9d4",
+              "surface": "#f9f9f9",
+              "surface-tint": "#4b53bc",
+              "surface-dim": "#dadada",
+              "surface-container-low": "#f3f3f4",
+              "surface-container-highest": "#e2e2e2",
+              "on-background": "#1a1c1c",
+              "surface-bright": "#f9f9f9",
+              "tertiary-fixed": "#d2e6f0",
+              "on-surface-variant": "#464653",
+              "outline-variant": "#c6c5d5",
+              "primary": "#00003c",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#00006e",
+              "outline": "#767684",
+              "on-primary-fixed-variant": "#3239a3",
+              "on-tertiary-fixed": "#0b1e26",
+              "tertiary": "#000d13",
+              "on-secondary-fixed-variant": "#004d62",
+              "tertiary-container": "#11242c",
+              "error-container": "#ffdad6",
+              "secondary-fixed": "#baeaff",
+              "on-secondary": "#ffffff",
+              "secondary": "#0c6780",
+              "primary-fixed": "#e0e0ff",
+              "background": "#f9f9f9",
+              "primary-container": "#000080",
+              "inverse-on-surface": "#f0f1f1",
+              "on-error": "#ffffff",
+              "on-surface": "#1a1c1c",
+              "error": "#ba1a1a",
+              "inverse-surface": "#2f3131",
+              "on-secondary-container": "#09657f",
+              "on-secondary-fixed": "#001f29",
+              "inverse-primary": "#bfc2ff",
+              "secondary-container": "#9ae1ff",
+              "on-error-container": "#93000a",
+              "on-primary-container": "#777eea",
+              "on-primary": "#ffffff",
+              "surface-container-high": "#e8e8e8",
+              "on-tertiary-fixed-variant": "#374952",
+              "on-tertiary": "#ffffff",
+              "surface-variant": "#e2e2e2",
+              "secondary-fixed-dim": "#89d0ed"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans", "sans-serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-layering { transition: background-color 0.3s ease; }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md shadow-[0px_0px_32px_0px_rgba(0,0,60,0.04)] flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="text-2xl font-extrabold text-[#00003c] tracking-tighter">클린팩토리</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="text-[#0c6780] border-b-2 border-[#0c6780] pb-1 font-semibold tracking-tight" href="#">홈</a>
+<a class="text-[#00003c]/70 hover:text-[#00003c] transition-colors font-semibold tracking-tight" href="#">청소구역</a>
+<a class="text-[#00003c]/70 hover:text-[#00003c] transition-colors font-semibold tracking-tight" href="#">이용후기</a>
+</div>
+<button class="bg-primary-container text-white px-6 py-2.5 rounded-full font-bold scale-95 active:opacity-80 transition-transform shadow-lg">전화상담 연결</button>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 md:pt-48 md:pb-32 px-8 bg-surface overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8 z-10">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-container/30 text-on-secondary-container text-sm font-semibold">
+                </div>
+<h1 class="text-5xl md:text-7xl font-extrabold text-primary leading-[1.1] tracking-tight">
+                    입주청소의 모든 것,<br/>
+<span class="text-secondary">클린팩토리</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-lg leading-relaxed">
+                    새로운 시작을 위한 가장 깨끗한 약속, <br>전문가의 손길로 보이지 않는 곳까지 세밀하게 케어하는 <br>프리미엄 입주청소 서비스를 경험하세요.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary-container text-white px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:translate-y-[-2px] transition-all">전화상담 연결</button>
+<button class="bg-surface-container-high text-primary px-8 py-4 rounded-full text-lg font-bold hover:bg-surface-container-highest transition-all">청소구역 안내</button>
+</div>
+</div>
+<div class="relative group">
+<!-- Decorative Elements -->
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-12 -left-12 w-48 h-48 bg-primary-fixed/20 rounded-full blur-2xl"></div>
+<div class="relative bg-surface-container-lowest rounded-[2rem] p-8 shadow-2xl border border-outline-variant/10 overflow-hidden aspect-[4/3] flex items-center justify-center">
+<img alt="Woman working on laptop" class="w-full h-full object-cover rounded-2xl grayscale-[0.2] brightness-[1.02]" data-alt="Modern minimalist living room with a woman in a beige sweater sitting on a plush white sofa, working on a sleek silver laptop, bright window light, semi-flat aesthetic" src="https://cdn.discordapp.com/attachments/983304455195869194/1488564163927216340/KakaoTalk_20240715_122153772_04.jpg?ex=69cfdfe8&is=69ce8e68&hm=9e78c691a7016699c2fc26e880bc172d3fee5888a4faba176bcdf9b4d4b29df3&"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent pointer-events-none"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+<div class="space-y-4">
+<h2 class="text-4xl md:text-5xl font-extrabold text-primary tracking-tight">
+                        새로운 삶의 공간을 위한<br/>완벽한 솔루션
+                    </h2>
+<div class="w-24 h-1.5 bg-secondary rounded-full"></div>
+</div>
+<p class="text-on-surface-variant max-w-md pb-2">
+                    단순한 청소를 넘어 공간의 가치를 높입니다. 각 용도에 최적화된 맞춤형 클리닝 프로세스를 만나보세요.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/5">
+<div class="h-48 mb-8 bg-surface-container-low rounded-xl overflow-hidden flex items-center justify-center">
+<img alt="Office cleaning" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" data-alt="Sleek modern office interior, detailed desk with monitor arm, ergonomic chair, glass partitions, clean aesthetic with semi-flat lighting and soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmrbq9hKbv5VM_9OhYLAkqK3Kp8dbql-3eCtU4KBy7ftY8sipAZQxEI2vearUf4REiIo0dc_-1Esa8_4nlfJfzIjcscr7xrfwZSr8ISUZUpM0lscIAgcUwkv405qWfMcOEJ3mDKKLo4Itqew_naiMx_sd32Qe6xuXCgDls7_BRXMx6KYeAka6u1L4dFHEy9yw1js9y_soyKzAvMD4PBGAS0N8eEQ4jiys_ql1tCY5MIqMOJkrjlNY5wy2d-wd9gXqacequu0ntEsE"/>
+</div>
+<h3 class="text-2xl font-bold text-primary mb-3">사무실 청소</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        업무 효율을 높이는 쾌적한 비즈니스 환경. 정기적인 케어부터 대규모 오피스 클리닝까지 완벽하게 처리합니다.
+                    </p>
+<div class="flex items-center text-secondary font-bold gap-2 group-hover:gap-4 transition-all cursor-pointer">
+                        자세히 보기 <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/5 ring-2 ring-primary-container/5">
+<div class="h-48 mb-8 bg-surface-container-low rounded-xl overflow-hidden flex items-center justify-center">
+<img alt="Premium cleaning supplies" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" data-alt="Collection of high-end eco-friendly cleaning supplies, organized elegantly with premium glass bottles, wooden brushes, and soft microfiber cloths in a semi-flat illustration style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCorOtmG8NBr4UGp5aN_kcSWEfmNtLmoQbo5v-huRrJ3EPFt_oJDHEbAPiVLm-uBpnJ07G6fJY9RQETpngNLS861uQkB7oFUjGMuG3mbTYPTqd2MpaoAXu4JJIVQ8Xl-soqdv8Ti81v_rn_EVXIEW2MGIg8lwYip0BEmGBBBaJLHu8hHCngtbXvyeos58mYZqpNxNiJq_Ynl2ejRIZAiOLsUeXwBdkvw2dqfLQbuFMzrdca3w53oLoVuPkIUhgnlENPynJpt4tDiqE"/>
+</div>
+<div class="inline-block px-3 py-1 bg-primary-container text-white text-[10px] font-bold rounded-full mb-3 tracking-widest uppercase">Premium</div>
+<h3 class="text-2xl font-bold text-primary mb-3">입주청소 플러스</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        친환경 약제와 특수 장비를 사용한 프리미엄 패키지. 새집증후군 제거와 피톤치드 케어가 포함됩니다.
+                    </p>
+<div class="flex items-center text-secondary font-bold gap-2 group-hover:gap-4 transition-all cursor-pointer">
+                        자세히 보기 <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/5">
+<div class="h-48 mb-8 bg-surface-container-low rounded-xl overflow-hidden flex items-center justify-center">
+<img alt="Bathroom care" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" data-alt="Pristine bathroom interior, sparkling chrome faucet, white tiles with perfect grout, clean mirror with soft reflections, luxury hotel aesthetic, semi-flat style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbt--lr7vcOpiHJFsjhTyrCmYy3WFHbS5xaQKhKCY5bRJIYhtsjNu_JkzERdqqkbMHKmbTxx81fw57ZF3kfXP9nXZ3FjRum01iosm3ZeTi7kHqNsEy0PFhXkTFaHnWMGZaWJT5xzH-OKVLjZKLr-UMBdXVVxCLfxylayavoy_4uHHi04rQHhJMJ52R0ASfeqzzzI0VsDmO066ZlQQfupKloS1bkXz4b6FnSSsAnbGCCiur3CRLPfFjjdKLjt8Hw-ZMTu_p5ppWcJg"/>
+</div>
+<h3 class="text-2xl font-bold text-primary mb-3">입주 청소</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        전용 고압 세척과 살균 소독으로 보이지 않는 오염까지. 화장실 타일 사이와 주방 기름때를 완벽하게 제거합니다.
+                    </p>
+<div class="flex items-center text-secondary font-bold gap-2 group-hover:gap-4 transition-all cursor-pointer">
+                        자세히 보기 <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8 bg-surface-container-lowest">
+<div class="max-w-5xl mx-auto bg-gradient-to-br from-[#000080] to-[#0c6780] rounded-[2.5rem] p-12 md:p-20 text-center relative overflow-hidden shadow-2xl">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+<div class="relative z-10">
+<h2 class="text-3xl md:text-5xl font-extrabold text-white mb-8 leading-tight">지금 바로 깨끗한 새 삶을<br/>시작해보세요.</h2>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-primary-container px-10 py-4 rounded-full text-lg font-bold shadow-lg active:scale-95 transition-transform">실시간 견적 확인</button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-10 py-4 rounded-full text-lg font-bold hover:bg-white/20 transition-all">카카오톡 상담하기</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#000d13] text-white py-16 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 mb-12">
+<div>
+<div class="text-3xl font-extrabold tracking-tighter mb-4">Pristine Canvas</div>
+<p class="text-slate-400 max-w-xs font-['Inter'] text-sm leading-relaxed">
+                        대한민국 프리미엄 클리닝 서비스의 표준. 고객님의 일상에 깨끗한 쉼표를 더합니다.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-6">
+<div class="space-y-4">
+<h4 class="font-bold text-slate-200">Services</h4>
+<ul class="space-y-2 text-slate-400 text-sm">
+<li class="hover:text-white transition-colors cursor-pointer">입주 청소</li>
+<li class="hover:text-white transition-colors cursor-pointer">사무실 청소</li>
+<li class="hover:text-white transition-colors cursor-pointer">이사 청소</li>
+<li class="hover:text-white transition-colors cursor-pointer">특수 청소</li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-200">Company</h4>
+<ul class="space-y-2 text-slate-400 text-sm">
+<li class="hover:text-white transition-colors cursor-pointer">About Us</li>
+<li class="hover:text-white transition-colors cursor-pointer">Partners</li>
+<li class="hover:text-white transition-colors cursor-pointer">Reviews</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="h-px bg-white/10 w-full mb-8"></div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 w-full font-['Inter'] text-sm leading-relaxed">
+<div class="text-slate-400">© 2024 Pristine Canvas. All rights reserved.</div>
+<div class="flex gap-8">
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Contact Support</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<div class="md:hidden fixed bottom-0 left-0 w-full z-50 bg-white/90 backdrop-blur-xl flex justify-around items-center px-4 py-3 rounded-t-2xl shadow-[0_-4px_20px_rgba(0,0,0,0.03)] border-t border-[#c6c5d5]/15">
+<a class="flex flex-col items-center justify-center bg-[#000080] text-white rounded-full px-5 py-2 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<span class="text-[10px] font-medium font-['Inter']">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span class="text-[10px] font-medium font-['Inter']">Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">cleaning_services</span>
+<span class="text-[10px] font-medium font-['Inter']">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 tap-highlight-transparent active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-[10px] font-medium font-['Inter']">Profile</span>
+</a>
+</div>
+</body></html>
