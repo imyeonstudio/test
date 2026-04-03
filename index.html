@@ -1,255 +1,240 @@
 <!DOCTYPE html>
-
-<html class="light" lang="ko"><head>
+<html class="dark" lang="en">
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>입주청소의 모든 것</title>
+<title>Kro Studio</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
         theme: {
           extend: {
             colors: {
-              "surface-container": "#eeeeee",
-              "primary-fixed-dim": "#bfc2ff",
-              "on-tertiary-container": "#798c96",
-              "tertiary-fixed-dim": "#b6c9d4",
-              "surface": "#f9f9f9",
-              "surface-tint": "#4b53bc",
-              "surface-dim": "#dadada",
-              "surface-container-low": "#f3f3f4",
-              "surface-container-highest": "#e2e2e2",
-              "on-background": "#1a1c1c",
-              "surface-bright": "#f9f9f9",
-              "tertiary-fixed": "#d2e6f0",
-              "on-surface-variant": "#464653",
-              "outline-variant": "#c6c5d5",
-              "primary": "#00003c",
-              "surface-container-lowest": "#ffffff",
-              "on-primary-fixed": "#00006e",
-              "outline": "#767684",
-              "on-primary-fixed-variant": "#3239a3",
-              "on-tertiary-fixed": "#0b1e26",
-              "tertiary": "#000d13",
-              "on-secondary-fixed-variant": "#004d62",
-              "tertiary-container": "#11242c",
-              "error-container": "#ffdad6",
-              "secondary-fixed": "#baeaff",
-              "on-secondary": "#ffffff",
-              "secondary": "#0c6780",
-              "primary-fixed": "#e0e0ff",
-              "background": "#f9f9f9",
-              "primary-container": "#000080",
-              "inverse-on-surface": "#f0f1f1",
-              "on-error": "#ffffff",
-              "on-surface": "#1a1c1c",
-              "error": "#ba1a1a",
-              "inverse-surface": "#2f3131",
-              "on-secondary-container": "#09657f",
-              "on-secondary-fixed": "#001f29",
-              "inverse-primary": "#bfc2ff",
-              "secondary-container": "#9ae1ff",
-              "on-error-container": "#93000a",
-              "on-primary-container": "#777eea",
-              "on-primary": "#ffffff",
-              "surface-container-high": "#e8e8e8",
-              "on-tertiary-fixed-variant": "#374952",
-              "on-tertiary": "#ffffff",
-              "surface-variant": "#e2e2e2",
-              "secondary-fixed-dim": "#89d0ed"
+              "primary-container": "#9c93fe",
+              "surface-container-low": "#1e1e24",
+              "on-background": "#ffffff",
+              "on-secondary": "#f6f9ff",
+              "primary-fixed-dim": "#8f86f0",
+              "on-primary-fixed": "#000000",
+              "on-error": "#fff7f7",
+              "surface-tint": "#5a51b7",
+              "surface-dim": "#3f3f46",
+              "on-tertiary-fixed": "#0b4b24",
+              "error-dim": "#6b0221",
+              "surface-container": "#27272a",
+              "surface": "#121212",
+              "tertiary-fixed": "#b4f5bd",
+              "on-tertiary": "#e8ffe7",
+              "on-primary-container": "#1b0179",
+              "tertiary": "#306b3f",
+              "outline-variant": "#52525b",
+              "surface-container-highest": "#3f3f46",
+              "inverse-surface": "#faf9fc",
+              "surface-bright": "#27272a",
+              "on-secondary-fixed": "#004369",
+              "on-primary-fixed-variant": "#261482",
+              "secondary": "#31638a",
+              "primary-dim": "#4e44aa",
+              "error": "#a8364b",
+              "secondary-container": "#cde5ff",
+              "on-surface": "#ffffff",
+              "primary-fixed": "#9c93fe",
+              "surface-container-lowest": "#09090b",
+              "background": "#121212",
+              "on-tertiary-container": "#235f35",
+              "secondary-dim": "#22577e",
+              "surface-container-high": "#3f3f46",
+              "on-tertiary-fixed-variant": "#2e693e",
+              "inverse-on-surface": "#121212",
+              "primary": "#5a51b7",
+              "inverse-primary": "#9c93fe",
+              "on-secondary-container": "#20567c",
+              "tertiary-container": "#b4f5bd",
+              "tertiary-dim": "#235e34",
+              "surface-variant": "#27272a",
+              "on-surface-variant": "#d4d4d8",
+              "secondary-fixed-dim": "#b1d9ff",
+              "secondary-fixed": "#cde5ff",
+              "on-primary": "#fcf7ff",
+              "on-error-container": "#6e0523",
+              "on-secondary-fixed-variant": "#2c5f87",
+              "error-container": "#f97386",
+              "tertiary-fixed-dim": "#a7e6b0",
+              "outline": "#a1a1aa"
             },
             fontFamily: {
-              "headline": ["Plus Jakarta Sans", "sans-serif"],
-              "body": ["Inter", "sans-serif"],
-              "label": ["Inter", "sans-serif"]
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
             },
-            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "9999px"},
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
           },
         },
       }
     </script>
 <style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .tonal-layering { transition: background-color 0.3s ease; }
-        body { font-family: 'Inter', sans-serif; }
-        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #121212;
+        color: #ffffff;
+      }
+      .glass-nav {
+        background: rgba(18, 18, 18, 0.8);
+        backdrop-filter: blur(20px);
+      }
+      .academic-gradient {
+        background: linear-gradient(135deg, #5a51b7 0%, #9c93fe 100%);
+      }
     </style>
 </head>
-<body class="bg-surface text-on-surface antialiased overflow-x-hidden">
-<!-- Top Navigation Bar -->
-<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md shadow-[0px_0px_32px_0px_rgba(0,0,60,0.04)] flex justify-between items-center px-8 py-4 max-w-full mx-auto">
-<div class="text-2xl font-extrabold text-[#00003c] tracking-tighter">클린팩토리</div>
-<div class="hidden md:flex gap-10 items-center">
-<a class="text-[#0c6780] border-b-2 border-[#0c6780] pb-1 font-semibold tracking-tight" href="#">홈</a>
-<a class="text-[#00003c]/70 hover:text-[#00003c] transition-colors font-semibold tracking-tight" href="#">청소구역</a>
-<a class="text-[#00003c]/70 hover:text-[#00003c] transition-colors font-semibold tracking-tight" href="#">이용후기</a>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-[#121212]/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold text-indigo-900 dark:text-indigo-100 italic font-headline">KRORAIE
 </div>
-<button class="bg-primary-container text-white px-6 py-2.5 rounded-full font-bold scale-95 active:opacity-80 transition-transform shadow-lg">전화상담 연결</button>
+<div class="hidden md:flex items-center space-x-8 font-['Plus_Jakarta_Sans'] font-medium text-sm tracking-tight">
+<a class="text-slate-600 dark:text-slate-400 hover:text-indigo-500 transition-colors" href="https://www.google.com" target="_blank">Home</a>
+</div>
+<div class="flex items-center space-x-4">
+<button onclick="window.open('https://www.google.com', '_blank')" class="p-2 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-lg transition-all active:scale-95 duration-200">
+</button>
+</div>
+</div>
 </nav>
-<!-- Hero Section -->
-<section class="relative pt-32 pb-20 md:pt-48 md:pb-32 px-8 bg-surface overflow-hidden">
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-<div class="space-y-8 z-10">
-<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-container/30 text-on-secondary-container text-sm font-semibold">
-                </div>
-<h1 class="text-5xl md:text-7xl font-extrabold text-primary leading-[1.1] tracking-tight">
-                    입주청소의 모든 것,<br/>
-<span class="text-secondary">클린팩토리</span>
-</h1>
-<p class="text-lg md:text-xl text-on-surface-variant max-w-lg leading-relaxed">
-                    새로운 시작을 위한 가장 깨끗한 약속, <br>전문가의 손길로 보이지 않는 곳까지 세밀하게 케어하는 <br>프리미엄 입주청소 서비스를 경험하세요.
-                </p>
-<div class="flex flex-wrap gap-4 pt-4">
-<button class="bg-primary-container text-white px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:translate-y-[-2px] transition-all">전화상담 연결</button>
-<button class="bg-surface-container-high text-primary px-8 py-4 rounded-full text-lg font-bold hover:bg-surface-container-highest transition-all">청소구역 안내</button>
-</div>
-</div>
-<div class="relative group">
-<!-- Decorative Elements -->
-<div class="absolute -top-12 -right-12 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl"></div>
-<div class="absolute -bottom-12 -left-12 w-48 h-48 bg-primary-fixed/20 rounded-full blur-2xl"></div>
-<div class="relative bg-surface-container-lowest rounded-[2rem] p-8 shadow-2xl border border-outline-variant/10 overflow-hidden aspect-[4/3] flex items-center justify-center">
-<img alt="Woman working on laptop" class="w-full h-full object-cover rounded-2xl grayscale-[0.2] brightness-[1.02]" data-alt="Modern minimalist living room with a woman in a beige sweater sitting on a plush white sofa, working on a sleek silver laptop, bright window light, semi-flat aesthetic" src="https://cdn.discordapp.com/attachments/983304455195869194/1488564163927216340/KakaoTalk_20240715_122153772_04.jpg?ex=69cfdfe8&is=69ce8e68&hm=9e78c691a7016699c2fc26e880bc172d3fee5888a4faba176bcdf9b4d4b29df3&"/>
-<div class="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent pointer-events-none"></div>
-</div>
-</div>
-</div>
-</section>
-<!-- Services Section -->
-<section class="py-24 px-8 bg-surface-container-low">
-<div class="max-w-7xl mx-auto">
-<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
-<div class="space-y-4">
-<h2 class="text-4xl md:text-5xl font-extrabold text-primary tracking-tight">
-                        새로운 삶의 공간을 위한<br/>완벽한 솔루션
-                    </h2>
-<div class="w-24 h-1.5 bg-secondary rounded-full"></div>
-</div>
-<p class="text-on-surface-variant max-w-md pb-2">
-                    단순한 청소를 넘어 공간의 가치를 높입니다. 각 용도에 최적화된 맞춤형 클리닝 프로세스를 만나보세요.
-                </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Service Card 1 -->
-<div class="group bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/5">
-<div class="h-48 mb-8 bg-surface-container-low rounded-xl overflow-hidden flex items-center justify-center">
-<img alt="Office cleaning" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" data-alt="Sleek modern office interior, detailed desk with monitor arm, ergonomic chair, glass partitions, clean aesthetic with semi-flat lighting and soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmrbq9hKbv5VM_9OhYLAkqK3Kp8dbql-3eCtU4KBy7ftY8sipAZQxEI2vearUf4REiIo0dc_-1Esa8_4nlfJfzIjcscr7xrfwZSr8ISUZUpM0lscIAgcUwkv405qWfMcOEJ3mDKKLo4Itqew_naiMx_sd32Qe6xuXCgDls7_BRXMx6KYeAka6u1L4dFHEy9yw1js9y_soyKzAvMD4PBGAS0N8eEQ4jiys_ql1tCY5MIqMOJkrjlNY5wy2d-wd9gXqacequu0ntEsE"/>
-</div>
-<h3 class="text-2xl font-bold text-primary mb-3">사무실 청소</h3>
-<p class="text-on-surface-variant leading-relaxed mb-6">
-                        업무 효율을 높이는 쾌적한 비즈니스 환경. 정기적인 케어부터 대규모 오피스 클리닝까지 완벽하게 처리합니다.
-                    </p>
-<div class="flex items-center text-secondary font-bold gap-2 group-hover:gap-4 transition-all cursor-pointer">
-                        자세히 보기 <span class="material-symbols-outlined">arrow_forward</span>
-</div>
-</div>
-<!-- Service Card 2 -->
-<div class="group bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/5 ring-2 ring-primary-container/5">
-<div class="h-48 mb-8 bg-surface-container-low rounded-xl overflow-hidden flex items-center justify-center">
-<img alt="Premium cleaning supplies" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" data-alt="Collection of high-end eco-friendly cleaning supplies, organized elegantly with premium glass bottles, wooden brushes, and soft microfiber cloths in a semi-flat illustration style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCorOtmG8NBr4UGp5aN_kcSWEfmNtLmoQbo5v-huRrJ3EPFt_oJDHEbAPiVLm-uBpnJ07G6fJY9RQETpngNLS861uQkB7oFUjGMuG3mbTYPTqd2MpaoAXu4JJIVQ8Xl-soqdv8Ti81v_rn_EVXIEW2MGIg8lwYip0BEmGBBBaJLHu8hHCngtbXvyeos58mYZqpNxNiJq_Ynl2ejRIZAiOLsUeXwBdkvw2dqfLQbuFMzrdca3w53oLoVuPkIUhgnlENPynJpt4tDiqE"/>
-</div>
-<div class="inline-block px-3 py-1 bg-primary-container text-white text-[10px] font-bold rounded-full mb-3 tracking-widest uppercase">Premium</div>
-<h3 class="text-2xl font-bold text-primary mb-3">입주청소 플러스</h3>
-<p class="text-on-surface-variant leading-relaxed mb-6">
-                        친환경 약제와 특수 장비를 사용한 프리미엄 패키지. 새집증후군 제거와 피톤치드 케어가 포함됩니다.
-                    </p>
-<div class="flex items-center text-secondary font-bold gap-2 group-hover:gap-4 transition-all cursor-pointer">
-                        자세히 보기 <span class="material-symbols-outlined">arrow_forward</span>
-</div>
-</div>
-<!-- Service Card 3 -->
-<div class="group bg-surface-container-lowest p-8 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-500 border border-outline-variant/5">
-<div class="h-48 mb-8 bg-surface-container-low rounded-xl overflow-hidden flex items-center justify-center">
-<img alt="Bathroom care" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" data-alt="Pristine bathroom interior, sparkling chrome faucet, white tiles with perfect grout, clean mirror with soft reflections, luxury hotel aesthetic, semi-flat style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbt--lr7vcOpiHJFsjhTyrCmYy3WFHbS5xaQKhKCY5bRJIYhtsjNu_JkzERdqqkbMHKmbTxx81fw57ZF3kfXP9nXZ3FjRum01iosm3ZeTi7kHqNsEy0PFhXkTFaHnWMGZaWJT5xzH-OKVLjZKLr-UMBdXVVxCLfxylayavoy_4uHHi04rQHhJMJ52R0ASfeqzzzI0VsDmO066ZlQQfupKloS1bkXz4b6FnSSsAnbGCCiur3CRLPfFjjdKLjt8Hw-ZMTu_p5ppWcJg"/>
-</div>
-<h3 class="text-2xl font-bold text-primary mb-3">입주 청소</h3>
-<p class="text-on-surface-variant leading-relaxed mb-6">
-                        전용 고압 세척과 살균 소독으로 보이지 않는 오염까지. 화장실 타일 사이와 주방 기름때를 완벽하게 제거합니다.
-                    </p>
-<div class="flex items-center text-secondary font-bold gap-2 group-hover:gap-4 transition-all cursor-pointer">
-                        자세히 보기 <span class="material-symbols-outlined">arrow_forward</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- CTA Section -->
-<section class="py-24 px-8 bg-surface-container-lowest">
-<div class="max-w-5xl mx-auto bg-gradient-to-br from-[#000080] to-[#0c6780] rounded-[2.5rem] p-12 md:p-20 text-center relative overflow-hidden shadow-2xl">
-<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
-<div class="relative z-10">
-<h2 class="text-3xl md:text-5xl font-extrabold text-white mb-8 leading-tight">지금 바로 깨끗한 새 삶을<br/>시작해보세요.</h2>
-<div class="flex flex-col sm:flex-row gap-4 justify-center">
-<button class="bg-white text-primary-container px-10 py-4 rounded-full text-lg font-bold shadow-lg active:scale-95 transition-transform">실시간 견적 확인</button>
-<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-10 py-4 rounded-full text-lg font-bold hover:bg-white/20 transition-all">카카오톡 상담하기</button>
-</div>
-</div>
-</div>
-</section>
-<!-- Footer -->
-<footer class="bg-[#000d13] text-white py-16 px-8">
-<div class="max-w-7xl mx-auto">
-<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 mb-12">
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<header class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
 <div>
-<div class="text-3xl font-extrabold tracking-tighter mb-4">Pristine Canvas</div>
-<p class="text-slate-400 max-w-xs font-['Inter'] text-sm leading-relaxed">
-                        대한민국 프리미엄 클리닝 서비스의 표준. 고객님의 일상에 깨끗한 쉼표를 더합니다.
+<span class="font-label text-xs uppercase tracking-widest text-primary font-semibold mb-3 block">관리자 모드로 접속 하셨네요! 반가워요!</span>
+<h1 class="font-headline text-5xl font-extrabold text-on-surface tracking-tight leading-tight">대학생을 위한 올인원 플랫폼</h1>
+<p class="mt-4 text-on-surface-variant max-w-2xl text-lg font-light">
+                        학생들을 위해 엄선된 도구 모음으로 학업 워크플로우를 한 단계 업그레이드하세요, <br>정확하고 효율적이며 세련된 기능을 제공합니다.
                     </p>
 </div>
-<div class="flex flex-wrap gap-x-12 gap-y-6">
-<div class="space-y-4">
-<h4 class="font-bold text-slate-200">Services</h4>
-<ul class="space-y-2 text-slate-400 text-sm">
-<li class="hover:text-white transition-colors cursor-pointer">입주 청소</li>
-<li class="hover:text-white transition-colors cursor-pointer">사무실 청소</li>
-<li class="hover:text-white transition-colors cursor-pointer">이사 청소</li>
-<li class="hover:text-white transition-colors cursor-pointer">특수 청소</li>
-</ul>
-</div>
-<div class="space-y-4">
-<h4 class="font-bold text-slate-200">Company</h4>
-<ul class="space-y-2 text-slate-400 text-sm">
-<li class="hover:text-white transition-colors cursor-pointer">About Us</li>
-<li class="hover:text-white transition-colors cursor-pointer">Partners</li>
-<li class="hover:text-white transition-colors cursor-pointer">Reviews</li>
-</ul>
+<div class="flex gap-3">
+<button onclick="window.open('https://www.google.com', '_blank')" class="px-6 py-3 rounded-full academic-gradient text-on-primary font-headline font-semibold text-sm shadow-lg shadow-primary/20 hover:opacity-90 transition-opacity active:scale-95">
+                        기능 추가 요청하기
+                    </button>
 </div>
 </div>
+</header>
+<section class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-surface-container-lowest p-8 flex flex-col justify-between min-h-[400px] transition-all hover:bg-surface-container">
+<div class="z-10">
+<div class="w-12 h-12 rounded-lg bg-primary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
 </div>
-<div class="h-px bg-white/10 w-full mb-8"></div>
-<div class="flex flex-col md:flex-row justify-between items-center gap-8 w-full font-['Inter'] text-sm leading-relaxed">
-<div class="text-slate-400">© 2024 Pristine Canvas. All rights reserved.</div>
-<div class="flex gap-8">
-<a class="text-slate-400 hover:text-white transition-colors" href="#">Terms of Service</a>
-<a class="text-slate-400 hover:text-white transition-colors" href="#">Privacy Policy</a>
-<a class="text-slate-400 hover:text-white transition-colors" href="#">Contact Support</a>
+<h2 class="font-headline text-3xl font-bold mb-4">시험 사기템, 교수님이 제일 싫어하는 AI</h2>
+<p class="text-on-surface-variant max-w-md text-base leading-relaxed">
+                        길게 보지 않아도, 핵심은 충분합니다.
+                        <br>모든 파일,유튜브 영상, PDF 까지 확실하게 요약하는 <br>Google NotebookLM 
+                    </p>
 </div>
+<div class="z-10 mt-8 flex items-center gap-4">
+<button onclick="window.open('https://notebooklm.google.com/', '_blank')" class="px-6 py-2.5 rounded-md bg-surface-container-low text-primary font-semibold text-sm hover:bg-surface-container-high transition-colors">
+                        바로가기
+                    </button>
+</div>
+<div class="absolute right-[-10%] bottom-[-10%] w-3/4 h-3/4 opacity-10 group-hover:opacity-20 transition-opacity">
+<img alt="Abstract digital network" class="w-full h-full object-contain" data-alt="Abstract digital network visualization with flowing lines and glowing nodes against a deep indigo background" src="https://cdn.discordapp.com/attachments/983304455195869194/1486350816469192795/icons8---96.png?ex=69c52f91&is=69c3de11&hm=1b44d198b0d7b6571360498d43ffbb5f147e8d563056e37bbcdbc26bbb859a39&"/>
+</div>
+</div>
+<div class="md:col-span-4 rounded-xl bg-surface-container-low p-8 flex flex-col transition-all hover:bg-surface-container-high">
+<div class="mb-8">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-secondary-container">account_balance</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">우리 대학교 LMS</h3>
+<p class="text-on-surface-variant text-sm"></p>
+</div>
+<div class="mt-auto">
+<a class="flex items-center justify-between text-sm font-semibold text-secondary group" href="https://lms.kmou.ac.kr/" target="_blank">
+                        한국 해양대학교 LMS로 이동하기
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-4 rounded-xl bg-surface-container-low p-8 flex flex-col transition-all hover:bg-surface-container-high">
+<div class="mb-8">
+<div class="w-10 h-10 rounded-lg bg-tertiary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-tertiary-container">chat</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">글솜씨가 뛰어난 똑똑한 비서</h3>
+<p class="text-on-surface-variant max-w-md text-base leading-relaxed">
+                        글 쓰기의 끝판왕, 클로드 AI
+                    </p>
+</div>
+<div class="z-10 mt-8 flex items-center gap-4">
+<button onclick="window.open('https://www.google.com', '_blank')" class="px-6 py-2.5 rounded-md bg-surface-container-low text-primary font-semibold text-sm hover:bg-surface-container-high transition-colors">
+                        바로가기
+                    </button>
+</div>
+<div class="mt-auto">
+<div class="relative">
+</div>
+</div>
+</div>
+<div class="md:col-span-4 rounded-xl bg-surface-container-lowest p-8 flex flex-col transition-all hover:bg-surface-container">
+<div class="mb-8">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed-dim flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-primary-fixed">calendar_month</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">시간표 관리</h3>
+<p class="text-on-surface-variant text-sm">시간표 연동 후 확인까지!</p>
+</div>
+<div class="mt-auto flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest border-2 border-surface-container-lowest"></div>
+<div class="w-8 h-8 rounded-full bg-surface-dim border-2 border-surface-container-lowest"></div>
+<div class="w-8 h-8 rounded-full bg-outline-variant border-2 border-surface-container-lowest"></div>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-2 gap-4">
+<button onclick="window.open('https://www.google.com', '_blank')" class="w-full bg-surface-container-lowest p-6 rounded-xl flex items-center gap-4 transition-all hover:shadow-lg hover:shadow-black/50 group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">contact_support</span>
+</div>
+<div class="text-left">
+<p class="font-headline font-bold text-sm">잠시만요... 기능이 아직 없어요</p>
+<p class="text-xs text-on-surface-variant">개발자가 열심히 제작하고 있다네요</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-outline-variant opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</button>
+<button onclick="window.open('https://www.google.com', '_blank')" class="w-full bg-surface-container-lowest p-6 rounded-xl flex items-center gap-4 transition-all hover:shadow-lg hover:shadow-black/50 group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">engineering</span>
+</div>
+<div class="text-left">
+<p class="font-headline font-bold text-sm">잠시만요... 기능이 아직 없어요</p>
+<p class="text-xs text-on-surface-variant">개발자가 열심히 제작하고 있다네요</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-outline-variant opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</button>
+</div>
+</section>
+<section class="mt-24 text-center max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-surface-dim text-6xl mb-4">format_quote</span>
+<blockquote class="font-headline text-2xl font-light italic text-on-surface-variant leading-relaxed">
+                "한 번도 실수해 보지 않은 사람은 새로운 것을 시도한 적이 없는 사람이다"
+            </blockquote>
+<cite class="mt-4 block font-label text-xs uppercase tracking-widest text-outline">— 아인슈타인 -</cite>
+</section>
+</main>
+<footer class="bg-[#121212] w-full py-12 px-8">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center border-t border-slate-800 mt-20 pt-8">
+<div class="mb-4 md:mb-0">
+<span class="font-bold text-slate-100 font-headline">The Scholarly Muse</span>
+<p class="font-['Be_Vietnam_Pro'] text-xs uppercase tracking-widest text-slate-500 mt-2">© 2024 The Scholarly Muse. All rights reserved.</p>
+</div>
+<div class="flex space-x-8 font-['Be_Vietnam_Pro'] text-xs uppercase tracking-widest">
+<a class="text-slate-500 hover:text-indigo-300 transition-colors" href="https://www.google.com" target="_blank">Privacy</a>
+<a class="text-slate-500 hover:text-indigo-300 transition-colors" href="https://www.google.com" target="_blank">Support</a>
 </div>
 </div>
 </footer>
-<!-- Bottom Navigation Bar (Mobile Only) -->
-<div class="md:hidden fixed bottom-0 left-0 w-full z-50 bg-white/90 backdrop-blur-xl flex justify-around items-center px-4 py-3 rounded-t-2xl shadow-[0_-4px_20px_rgba(0,0,0,0.03)] border-t border-[#c6c5d5]/15">
-<a class="flex flex-col items-center justify-center bg-[#000080] text-white rounded-full px-5 py-2 tap-highlight-transparent active:scale-90 transition-transform" href="#">
-<span class="material-symbols-outlined text-[20px]">home</span>
-<span class="text-[10px] font-medium font-['Inter']">Home</span>
-</a>
-<a class="flex flex-col items-center justify-center text-slate-500 tap-highlight-transparent active:scale-90 transition-transform" href="#">
-<span class="material-symbols-outlined text-[20px]">calendar_month</span>
-<span class="text-[10px] font-medium font-['Inter']">Book</span>
-</a>
-<a class="flex flex-col items-center justify-center text-slate-500 tap-highlight-transparent active:scale-90 transition-transform" href="#">
-<span class="material-symbols-outlined text-[20px]">cleaning_services</span>
-<span class="text-[10px] font-medium font-['Inter']">Services</span>
-</a>
-<a class="flex flex-col items-center justify-center text-slate-500 tap-highlight-transparent active:scale-90 transition-transform" href="#">
-<span class="material-symbols-outlined text-[20px]">person</span>
-<span class="text-[10px] font-medium font-['Inter']">Profile</span>
-</a>
-</div>
-</body></html>
+</body>
+</html>
